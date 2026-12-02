@@ -1,5 +1,4 @@
-
 User-agent: *
 Allow: /
 
-Sitemap: https://sadafrealstate.ir/sitemap.xml
+Sitemap: https://sadafrealestate.ir/sitemap.xml
